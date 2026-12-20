@@ -1,0 +1,10 @@
+[package]
+name = "set_identity_engine"
+version = "1.1.0"
+edition = "2021"
+description = "Движок проверки тождеств над конечными множествами"
+
+
+[dependencies]
+
+[dev-dependencies]
